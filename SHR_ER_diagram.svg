@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>SHR ER diagram</title>
+<rect width="1100" height="700" fill="#ffffff"/>
+<rect x="40" y="60" width="230" height="138" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="40" y="60" width="230" height="28" fill="#dbe9f7" stroke="#333" stroke-width="1.5"/>
+<text x="155.0" y="79" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">rooms</text>
+<text x="48" y="103" font-size="11" font-weight="bold" fill="#a33">PK</text>
+<text x="74" y="103" font-size="12" fill="#111">id</text>
+<text x="262" y="103" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="40" y1="110" x2="270" y2="110" stroke="#ddd"/>
+<text x="74" y="125" font-size="12" fill="#111">room_number</text>
+<text x="262" y="125" font-size="11" text-anchor="end" fill="#666">TEXT, unique</text>
+<line x1="40" y1="132" x2="270" y2="132" stroke="#ddd"/>
+<text x="74" y="147" font-size="12" fill="#111">floor</text>
+<text x="262" y="147" font-size="11" text-anchor="end" fill="#666">INTEGER 1-3</text>
+<line x1="40" y1="154" x2="270" y2="154" stroke="#ddd"/>
+<text x="74" y="169" font-size="12" fill="#111">yearly_price</text>
+<text x="262" y="169" font-size="11" text-anchor="end" fill="#666">INTEGER (XAF)</text>
+<line x1="40" y1="176" x2="270" y2="176" stroke="#ddd"/>
+<text x="74" y="191" font-size="12" fill="#111">status</text>
+<text x="262" y="191" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<rect x="40" y="330" width="230" height="160" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="40" y="330" width="230" height="28" fill="#dbe9f7" stroke="#333" stroke-width="1.5"/>
+<text x="155.0" y="349" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">tenants</text>
+<text x="48" y="373" font-size="11" font-weight="bold" fill="#a33">PK</text>
+<text x="74" y="373" font-size="12" fill="#111">id</text>
+<text x="262" y="373" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="40" y1="380" x2="270" y2="380" stroke="#ddd"/>
+<text x="74" y="395" font-size="12" fill="#111">full_name</text>
+<text x="262" y="395" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="40" y1="402" x2="270" y2="402" stroke="#ddd"/>
+<text x="74" y="417" font-size="12" fill="#111">phone</text>
+<text x="262" y="417" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="40" y1="424" x2="270" y2="424" stroke="#ddd"/>
+<text x="74" y="439" font-size="12" fill="#111">school</text>
+<text x="262" y="439" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="40" y1="446" x2="270" y2="446" stroke="#ddd"/>
+<text x="74" y="461" font-size="12" fill="#111">id_number</text>
+<text x="262" y="461" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="40" y1="468" x2="270" y2="468" stroke="#ddd"/>
+<text x="74" y="483" font-size="12" fill="#111">emergency_contact</text>
+<text x="262" y="483" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<rect x="430" y="190" width="230" height="204" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="430" y="190" width="230" height="28" fill="#fdf0d5" stroke="#333" stroke-width="1.5"/>
+<text x="545.0" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">occupancies</text>
+<text x="438" y="233" font-size="11" font-weight="bold" fill="#a33">PK</text>
+<text x="464" y="233" font-size="12" fill="#111">id</text>
+<text x="652" y="233" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="430" y1="240" x2="660" y2="240" stroke="#ddd"/>
+<text x="438" y="255" font-size="11" font-weight="bold" fill="#a33">FK</text>
+<text x="464" y="255" font-size="12" fill="#111">tenant_id</text>
+<text x="652" y="255" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="430" y1="262" x2="660" y2="262" stroke="#ddd"/>
+<text x="438" y="277" font-size="11" font-weight="bold" fill="#a33">FK</text>
+<text x="464" y="277" font-size="12" fill="#111">room_id</text>
+<text x="652" y="277" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="430" y1="284" x2="660" y2="284" stroke="#ddd"/>
+<text x="464" y="299" font-size="12" fill="#111">academic_year</text>
+<text x="652" y="299" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="430" y1="306" x2="660" y2="306" stroke="#ddd"/>
+<text x="464" y="321" font-size="12" fill="#111">start_date</text>
+<text x="652" y="321" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="430" y1="328" x2="660" y2="328" stroke="#ddd"/>
+<text x="464" y="343" font-size="12" fill="#111">end_date</text>
+<text x="652" y="343" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="430" y1="350" x2="660" y2="350" stroke="#ddd"/>
+<text x="464" y="365" font-size="12" fill="#111">rent_amount</text>
+<text x="652" y="365" font-size="11" text-anchor="end" fill="#666">INTEGER (XAF)</text>
+<line x1="430" y1="372" x2="660" y2="372" stroke="#ddd"/>
+<text x="464" y="387" font-size="12" fill="#111">status</text>
+<text x="652" y="387" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<rect x="820" y="190" width="230" height="204" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="820" y="190" width="230" height="28" fill="#e3f3dc" stroke="#333" stroke-width="1.5"/>
+<text x="935.0" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">payments</text>
+<text x="828" y="233" font-size="11" font-weight="bold" fill="#a33">PK</text>
+<text x="854" y="233" font-size="12" fill="#111">id</text>
+<text x="1042" y="233" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="820" y1="240" x2="1050" y2="240" stroke="#ddd"/>
+<text x="828" y="255" font-size="11" font-weight="bold" fill="#a33">FK</text>
+<text x="854" y="255" font-size="12" fill="#111">occupancy_id</text>
+<text x="1042" y="255" font-size="11" text-anchor="end" fill="#666">INTEGER, unique</text>
+<line x1="820" y1="262" x2="1050" y2="262" stroke="#ddd"/>
+<text x="828" y="277" font-size="11" font-weight="bold" fill="#a33">FK</text>
+<text x="854" y="277" font-size="12" fill="#111">recorded_by</text>
+<text x="1042" y="277" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="820" y1="284" x2="1050" y2="284" stroke="#ddd"/>
+<text x="854" y="299" font-size="12" fill="#111">receipt_number</text>
+<text x="1042" y="299" font-size="11" text-anchor="end" fill="#666">TEXT, unique</text>
+<line x1="820" y1="306" x2="1050" y2="306" stroke="#ddd"/>
+<text x="854" y="321" font-size="12" fill="#111">amount</text>
+<text x="1042" y="321" font-size="11" text-anchor="end" fill="#666">INTEGER (XAF)</text>
+<line x1="820" y1="328" x2="1050" y2="328" stroke="#ddd"/>
+<text x="854" y="343" font-size="12" fill="#111">method</text>
+<text x="1042" y="343" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="820" y1="350" x2="1050" y2="350" stroke="#ddd"/>
+<text x="854" y="365" font-size="12" fill="#111">reference</text>
+<text x="1042" y="365" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="820" y1="372" x2="1050" y2="372" stroke="#ddd"/>
+<text x="854" y="387" font-size="12" fill="#111">paid_on</text>
+<text x="1042" y="387" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<rect x="820" y="470" width="230" height="160" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<rect x="820" y="470" width="230" height="28" fill="#f3dcdc" stroke="#333" stroke-width="1.5"/>
+<text x="935.0" y="489" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">users</text>
+<text x="828" y="513" font-size="11" font-weight="bold" fill="#a33">PK</text>
+<text x="854" y="513" font-size="12" fill="#111">id</text>
+<text x="1042" y="513" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<line x1="820" y1="520" x2="1050" y2="520" stroke="#ddd"/>
+<text x="854" y="535" font-size="12" fill="#111">full_name</text>
+<text x="1042" y="535" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="820" y1="542" x2="1050" y2="542" stroke="#ddd"/>
+<text x="854" y="557" font-size="12" fill="#111">phone</text>
+<text x="1042" y="557" font-size="11" text-anchor="end" fill="#666">TEXT, unique</text>
+<line x1="820" y1="564" x2="1050" y2="564" stroke="#ddd"/>
+<text x="854" y="579" font-size="12" fill="#111">password_hash</text>
+<text x="1042" y="579" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="820" y1="586" x2="1050" y2="586" stroke="#ddd"/>
+<text x="854" y="601" font-size="12" fill="#111">role</text>
+<text x="1042" y="601" font-size="11" text-anchor="end" fill="#666">TEXT</text>
+<line x1="820" y1="608" x2="1050" y2="608" stroke="#ddd"/>
+<text x="854" y="623" font-size="12" fill="#111">is_active</text>
+<text x="1042" y="623" font-size="11" text-anchor="end" fill="#666">INTEGER</text>
+<polyline points="270,129 350,129 350,240 430,240" stroke="#333" stroke-width="1.4" fill="none"/>
+<line x1="285" y1="121" x2="285" y2="137" stroke="#333" stroke-width="1.4" fill="none"/>
+<polyline points="415,240 430,228" stroke="#333" stroke-width="1.4" fill="none"/><polyline points="415,240 430,252" stroke="#333" stroke-width="1.4" fill="none"/><line x1="415" y1="240" x2="430" y2="240" stroke="#333" stroke-width="1.4" fill="none"/>
+<text x="358" y="186" font-size="11" font-style="italic" fill="#444">is booked in</text>
+<polyline points="270,410 350,410 350,350 430,350" stroke="#333" stroke-width="1.4" fill="none"/>
+<line x1="285" y1="402" x2="285" y2="418" stroke="#333" stroke-width="1.4" fill="none"/>
+<polyline points="415,350 430,338" stroke="#333" stroke-width="1.4" fill="none"/><polyline points="415,350 430,362" stroke="#333" stroke-width="1.4" fill="none"/><line x1="415" y1="350" x2="430" y2="350" stroke="#333" stroke-width="1.4" fill="none"/>
+<text x="358" y="392" font-size="11" font-style="italic" fill="#444">signs</text>
+<polyline points="660,300 820,300" stroke="#333" stroke-width="1.4" fill="none"/>
+<line x1="675" y1="292" x2="675" y2="308" stroke="#333" stroke-width="1.4" fill="none"/>
+<line x1="810" y1="292" x2="810" y2="308" stroke="#333" stroke-width="1.4" fill="none"/>
+<circle cx="798" cy="300" r="4" fill="#fff" stroke="#333" stroke-width="1.4"/>
+<text x="740" y="292" font-size="11" text-anchor="middle" font-style="italic" fill="#444">is settled by</text>
+<text x="690" y="318" font-size="10" fill="#666">1</text><text x="780" y="318" font-size="10" fill="#666">0..1</text>
+<polyline points="935,470 935,394" stroke="#333" stroke-width="1.4" fill="none"/>
+<line x1="927" y1="455" x2="943" y2="455" stroke="#333" stroke-width="1.4" fill="none"/>
+<polyline points="935,409 923,394" stroke="#333" stroke-width="1.4" fill="none"/><polyline points="935,409 947,394" stroke="#333" stroke-width="1.4" fill="none"/><line x1="935" y1="409" x2="935" y2="394" stroke="#333" stroke-width="1.4" fill="none"/>
+<text x="945" y="440" font-size="11" font-style="italic" fill="#444">records</text>
+<text x="40" y="540" font-size="13" font-weight="bold" fill="#333">Business rules</text>
+<text x="40" y="560" font-size="12" fill="#333">- One room has at most one active occupancy at a time.</text>
+<text x="40" y="580" font-size="12" fill="#333">- Rent is paid yearly, in full: one occupancy has at most one payment (0 = pending).</text>
+<text x="40" y="600" font-size="12" fill="#333">- rent_amount is copied from rooms.yearly_price (300000 / 345000 / 315000 XAF for floors 1 / 2 / 3).</text>
+<text x="40" y="620" font-size="12" fill="#333">- method: cash, mtn_momo, orange_money; reference is the mobile money transaction ID (null for cash).</text>
+<text x="40" y="640" font-size="12" fill="#333">- status values: rooms (available, occupied, maintenance); occupancies (pending, active, ended).</text>
+<text x="40" y="660" font-size="12" fill="#333">- Receipt = payment + tenant + room + caretaker (recorded_by); hostel name, address, contact and logo are configuration.</text>
+<text x="40" y="690" font-size="11" fill="#666">Notation: crow's foot = many, bar = one, circle + bar = zero or one. PK primary key, FK foreign key.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjMTdmMmVlMi00OWI3LTRkYWYtYjYxYy0zMDllOWFmYjY3ZDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaF0w9UdyJ5ByHQrOsbJ6nVIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozNGJlZjFmZC05NWE4LTQxZmQtYWJkYy03YjAzYjRkZTNhNDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoEcso8VFzuF/qm27oXFgJ1QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg0fOTTUoMF1WkP2Lz/WbQZi9hhzJM+VcacBq71HBL8fakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaPj0ujBnCH4tuwL24EJbo4sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEno/bR8Jp5dOjjY9jGN91RmnImwHK6hInf9wx0Yx0kbZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS+TZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMxN2YyZWUyLTQ5YjctNGRhZi1iNjFjLTMwOWU5YWZiNjdkMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFhY2RiMWI3LWM0YWYtNDIwOS05MTc0LWEwMTgyYWU2MDY5ZHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDR85NNSgwXVaQ/YvP9ZtBmL2GHMkz5VxpwGrvUcEvx9qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUkRdjq9RUDPMUROW3QV39xk7Uxvv5OWjpYFJAtr8756iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg5ROnwxoZQ8hZG/AcuZCcx9ZYLTH4I/aIwZVKLrYWfip0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQNqzjDQtsa9tCGHsGWUQDTFLx/TK8/dGPk+caGZ8pLWr6poDqisDWizHwpTOk5iNDSOKBL7dXgZ3LnSYIER38L0=</c2pa:manifest></metadata></svg>
